@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Диковина — антикварная барахолка</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="shop.js"></script>
+<header id="top">
+<a class="logo" href="#top"><span data-icon="star"></span>Диковина</a>
+<nav><a href="#catalog">Каталог</a><button data-a="about">О лавке</button><button data-a="delivery">Доставка</button></nav>
+<div class="tools">
+<button data-a="search" aria-label="Поиск" data-icon="search"></button>
+<button data-a="favorites" aria-label="Избранное" data-icon="heart"></button>
+<button data-a="cart" aria-label="Корзина" data-icon="bag"></button>
+<button class="mobile" data-a="menu" aria-label="Меню" data-icon="menu"></button>
+</div></header>
+<main>
+<section class="hero" aria-label="Избранные предметы"><div class="scene"></div>
+<div class="intro">
+<div class="label"><span data-icon="spark"></span>Антикварная барахолка</div>
+<h1 aria-live="polite">Лавка<br><i>диковин</i></h1>
+<a class="cta" href="#catalog">Смотреть каталог <span data-icon="arrow"></span></a>
+</div>
+<button class="hotspot" data-a="item" data-id="11" aria-label="Посмотреть бюст Венеры"><span>+</span><em>Бюст Венеры</em></button>
+<div class="switcher"><button data-a="left" data-icon="arrow" aria-label="Предыдущая обложка"></button><span id="counter">01</span><span class="track"></span>03<button data-a="right" data-icon="arrow" aria-label="Следующая обложка"></button></div></section>
+<section id="catalog">
+<div class="row"><h2>Каталог<sup id="amount"></sup></h2>
+<div class="controls"><button data-a="refine" class="refine" aria-label="Фильтры"><span data-icon="sliders"></span><span>Фильтры</span><b id="num"></b></button><label class="sort"><span data-icon="sort"></span><select id="sort" aria-label="Сортировка"><option value="0">По умолчанию</option><option value="1">Сначала дешевле</option><option value="-1">Сначала дороже</option><optgroup label="Год создания"><option value="oldest">Сначала старые</option><option value="newest">Сначала новые</option></optgroup></select></label></div></div>
+<div id="filters"></div>
+<div id="summary" aria-live="polite"></div><div id="grid"></div>
+</section></main>
+<footer><a href="#top" class="logo"><span data-icon="star"></span>Диковина</a><button data-a="about">О лавке</button><button data-a="delivery">Доставка</button><a class="up" href="#top" aria-label="Наверх" data-icon="arrow"></a></footer>
+<dialog aria-labelledby="title"><button class="close" data-icon="close" data-a="close" aria-label="Закрыть"></button><div id="panel"></div></dialog>
+</html>
+
